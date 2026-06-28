@@ -1,0 +1,9 @@
+Review,Sentiment
+"This product is amazing, I loved it",Positive
+"Worst experience ever, very bad",Negative
+"Average quality, nothing special",Positive
+"Excellent product, highly recommended",Positive
+"Not good, waste of money",Negative
+Pretty decent and useful,Positive
+"Absolutely fantastic, great job",Positive
+Very boring and useless,Negative
